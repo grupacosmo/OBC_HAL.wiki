@@ -23,3 +23,12 @@ winget install Docker.DockerDesktop
 
 ### STM32CubeMX
 [Download here (ST account required)](https://www.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stm32cubemx.license=1649253670598.product=STM32CubeMX-Win.version=6.5.0.html#get-software)
+
+## How to build
+From the root directory of the OBC2 repo:
+```
+mkdir build
+cd build
+cmake .. -DCMAKE_TOOLCHAIN_FILE=../cmake/arm-gcc.cmake
+cmake --build .
+```
