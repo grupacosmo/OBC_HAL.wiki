@@ -27,15 +27,8 @@ winget install Docker.DockerDesktop
 [Download here (ST account required)](https://www.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stm32cubemx.license=1649253670598.product=STM32CubeMX-Win.version=6.5.0.html#get-software)
 
 # How to run Docker
-
-## Build
 ```bash
-docker build --pull --rm -f "Dockerfile" -t obc2:latest "."
-```
-
-## Run
-```bash
-docker run --rm -it --privileged -v "$(PWD):/home/OBC2" obc2:latest bash
+docker-compose run obc2
 ```
 
 # How to build project
