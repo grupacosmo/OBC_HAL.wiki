@@ -9,11 +9,6 @@ Run cmd.exe and run following command:
 winget install Git.Git
 ```
 
-## Install GNU Arm Embedded Toolchain
-```powershell
-winget install Arm.GnuArmEmbeddedToolchain
-```
-
 ## Install Docker
 1. Enable virtualization in BIOS (look for VDU or sth).
 2. Run:
