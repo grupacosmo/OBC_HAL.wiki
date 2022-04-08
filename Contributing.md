@@ -37,8 +37,6 @@ docker-compose run obc2
 # How to build project
 From the root directory of the OBC2 repo:
 ```bash
-mkdir build
-cd build
-cmake .. -DCMAKE_TOOLCHAIN_FILE=../cmake/arm-gcc.cmake
+cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=cmake/arm-gcc.cmake
 cmake --build .
 ```
