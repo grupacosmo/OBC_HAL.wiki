@@ -30,7 +30,7 @@ winget install Docker.DockerDesktop
 
 ## Build
 ```bash
-docker build --pull --rm -f "Dockerfile" -t obc2:latest "." <
+docker build --pull --rm -f "Dockerfile" -t obc2:latest "."
 ```
 
 ## Run
