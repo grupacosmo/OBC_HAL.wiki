@@ -24,7 +24,7 @@ winget install Docker.DockerDesktop
 # Using Docker
 ## Run
 ```bash
-docker-compose run obc2
+docker compose run obc2
 ```
 ## Exit
 `ctrl+d`
