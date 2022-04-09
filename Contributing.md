@@ -22,6 +22,18 @@ winget install Docker.DockerDesktop
 [Download here (ST account required)](https://www.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stm32cubemx.license=1649253670598.product=STM32CubeMX-Win.version=6.5.0.html#get-software)
 
 # Using Docker
+You can either build the container yourself or pull it from _Docker Hub_.
+
+## Build
+```bash
+docker compose build obc2
+```
+
+## Pull
+```bash
+docker compose pull obc2
+```
+
 ## Run
 ```bash
 docker compose run obc2
